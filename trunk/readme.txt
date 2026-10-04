@@ -5,7 +5,7 @@ Tags: links, url audit, csv export, content audit, admin
 Requires at least: 5.6
 Tested up to: 7.0.2
 Requires PHP: 8.0
-Stable tag: 2.3.5
+Stable tag: 2.3.6
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: LinkGather
  * Description: Admin utility to gather internal post/page URLs with post type, author, title, and date filters, one-click URL copying, sorting, pagination, and CSV export (including author).
- * Version: 2.3.5
+ * Version: 2.3.6
  * Requires at least: 5.6
  * Tested up to: 7.0.2
  * Requires PHP: 8.0
@@ -157,6 +157,12 @@ if ( ! function_exists( 'tghhub_render_landing_page' ) ) {
                 'name'        => __( 'SoundGeek', 'linkgather' ),
                 'description' => __( 'Clean up a recording: background noise, mains hum and levels, on your own machine.', 'linkgather' ),
                 'url'         => 'https://techygeekshome.info/soundgeek/',
+                'cta'         => __( 'View / Download', 'linkgather' ),
+            ),
+            array(
+                'name'        => __( 'LingoGeek', 'linkgather' ),
+                'description' => __( 'Translate Word documents, PDFs and subtitle files offline, keeping the layout.', 'linkgather' ),
+                'url'         => 'https://techygeekshome.info/lingogeek/',
                 'cta'         => __( 'View / Download', 'linkgather' ),
             ),
             array(
